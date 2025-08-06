@@ -1,0 +1,128 @@
+:root {
+  --bg-color: #0f1019;
+  --grey-color: rgba(132, 132, 132, 0.741);
+  --div-height: 690px;
+}
+
+.container {
+  width: 1200px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: "Google Sans Code", monospace;
+}
+
+button {
+  font-family: "Google Sans Code", monospace;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 340px;
+}
+
+.nav-link {
+  font-weight: 100;
+  font-size: 20px;
+  color: var(--grey-color);
+}
+
+.nav-link:hover {
+  color: white;
+}
+
+.tdl-div {
+  width: 588px;
+  height: var(--div-height);
+  margin: 0 auto;
+
+  border: 3px solid var(--grey-color);
+  border-radius: 24px;
+}
+
+.tdl-title {
+  font-size: 24px;
+  color: white;
+  font-weight: 900;
+  text-align: center;
+}
+
+.tdl-button {
+  font-size: 14px;
+  padding: 9px 36px;
+  background-color: transparent;
+  color: white;
+  border-color: var(--grey-color);
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  margin-left: 210px;
+}
+
+.tdl-form {
+  margin-top: 20px;
+  margin-left: 128px;
+}
+
+.tdl-input {
+  font-size: 20px;
+  text-align: center;
+  background-color: transparent;
+  border-color: var(--grey-color);
+  border-radius: 10px;
+  color: var(--grey-color);
+  font-family: "Google Sans Code", monospace;
+}
+
+.tdl-del {
+  background-color: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.tdl-svg {
+  fill: var(--grey-color);
+  width: 20px;
+  height: 20px;
+}
+
+.to-do-list {
+  margin-bottom: 30px;
+}
+
+.footer-me {
+  color: var(--grey-color);
+}
+
+.footer-svg {
+  width: 30px;
+  height: 30px;
+}
+
+.version {
+  color: var(--grey-color);
+}
+
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.about-title {
+  font-size: 36px;
+  color: white;
+}
+
+.about-text {
+  font-size: 25px;
+  width: 400px;
+  color: var(--grey-color);
+}
+
+.about-link {
+  color: white;
+}

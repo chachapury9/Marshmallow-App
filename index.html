@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marshmallow App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header container">
+      <nav class="nav">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="./index.html" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="./about.html" class="nav-link">About</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
+    <br />
+    <main>
+      <section class="to-do-list container">
+        <div class="tdl-div">
+          <h2 class="tdl-title">To-do list for today:</h2>
+          <button class="tdl-button" id="tdl-button">Add task</button>
+          <div class="tdl-tasks" id="tdl-tasks"></div>
+        </div>
+      </section>
+    </main>
+    <hr />
+    <footer class="footer container">
+      <div class="footer-info">
+        <div class="footer-adv">
+          <p class="footer-me"><i>Created by Chachapury</i></p>
+          <a href="https://github.com/chachapury9">
+            <svg class="footer-svg">
+              <use href="./images/symbol-defs.svg#icon-github"></use>
+            </svg>
+          </a>
+        </div>
+
+        <p class="version">Version: 1.0</p>
+      </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+      var task = `
+        <form class="tdl-form">
+          <input type="checkbox" class="tdl-box" />
+          <input type="text" class="tdl-input" placeholder="" />
+          <button class="tdl-del delete-btn">
+                  <svg class="tdl-svg">
+                    <use href="./images/symbol-defs.svg#icon-bin"></use>
+                  </svg>
+                </button>
+        </form>
+      `;
+      var tasksCreated = 2;
+
+      var clickHandler = function () {
+        if (tasksCreated > 11) {
+          alert("Can't create more than 11 tasks!");
+          return;
+        }
+
+        $("#tdl-tasks").append(task);
+        tasksCreated++;
+      };
+
+      $("#tdl-button").click(clickHandler);
+
+      $("#tdl-tasks").on("click", ".delete-btn", function () {
+        $(this).closest(".tdl-form").remove();
+        tasksCreated--;
+      });
+    </script>
+  </body>
+</html>
